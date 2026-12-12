@@ -97,12 +97,6 @@ npm run build
 
 Os arquivos compilados serão gerados na pasta `dist/`.
 
-## Entrega pelo GitHub
-
-1. Crie um repositório no GitHub.
-2. Envie o código-fonte, `db.json`, `package.json`, `.env.example` e este README.
-3. Não envie `node_modules`, `dist` ou o arquivo `.env`.
-4. Envie ao professor o link direto do repositório.
 
 ## Identificação
 
