@@ -104,6 +104,8 @@ Os arquivos compilados serão gerados na pasta `dist/`.
 3. Não envie `node_modules`, `dist` ou o arquivo `.env`.
 4. Envie ao professor o link direto do repositório.
 
-## Identificação do estudante
+## Identificação
 
-Preencha seu nome e identificação acadêmica conforme solicitado pelo professor.
+Nome: Hugo Palmiro Bento Francisco
+RA: 24001655
+
