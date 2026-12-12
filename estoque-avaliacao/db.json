@@ -1,0 +1,54 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Teclado Mecânico RGB",
+      "descricao": "Teclado USB com iluminação RGB e switches mecânicos para uso diário.",
+      "categoria": "Periféricos",
+      "preco": 189.9,
+      "quantidade": 12,
+      "sku": "TEC-001",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "nome": "Mouse Sem Fio",
+      "descricao": "Mouse óptico sem fio com conexão USB e design ergonômico.",
+      "categoria": "Periféricos",
+      "preco": 79.9,
+      "quantidade": 3,
+      "sku": "MOU-002",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "3",
+      "nome": "Monitor Full HD 24",
+      "descricao": "Monitor de 24 polegadas com resolução Full HD e entrada HDMI.",
+      "categoria": "Monitores",
+      "preco": 899,
+      "quantidade": 8,
+      "sku": "MON-003",
+      "dataCadastro": "2026-12-02"
+    },
+    {
+      "id": "4",
+      "nome": "Cabo USB-C",
+      "descricao": "Cabo USB-C de carregamento rápido com um metro de comprimento.",
+      "categoria": "Acessórios",
+      "preco": 39.9,
+      "quantidade": 0,
+      "sku": "CAB-004",
+      "dataCadastro": "2026-12-03"
+    },
+    {
+      "nome": "fone de ouvido sem fio",
+      "descricao": "fone de ouvido sem fio branco",
+      "categoria": "Acessórios",
+      "preco": 100,
+      "quantidade": 10,
+      "sku": "TEC-010",
+      "dataCadastro": "2026-12-11",
+      "id": "KLA7tO_"
+    }
+  ]
+}
